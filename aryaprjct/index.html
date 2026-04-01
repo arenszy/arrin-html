@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>BUAT RIRIN IMUTT</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      text-align: center;
+      padding: 50px;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #yes {
+      background: green;
+      color: white;
+      position: absolute;
+    }
+
+    #no {
+      background: red;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>haii ririnn</h2>
+  <p>Aku suka sama kamu 💖</p>
+  <p>Mau gaa jadi pacar aku bubb?</p>
+
+  <button id="yes">Mau 😆</button>
+  <br>
+  <button id="no" onclick="tidak()">Gamau _-</button>
+
+  <p id="hasil"></p>
+</div>
+
+<script>
+  const yesBtn = document.getElementById("yes");
+
+  function pindah() {
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+
+    yesBtn.style.left = x + "px";
+    yesBtn.style.top = y + "px";
+  }
+
+  // pindah tiap 1 detik
+  setInterval(pindah, 1000);
+
+  function tidak() {
+    document.getElementById("hasil").textContent = "Yahh 😅 gapapa kok";
+  }
+</script>
+
+</body>
+</html>
